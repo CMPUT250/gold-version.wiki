@@ -6,8 +6,9 @@ General Stuff:
 - disable main character attack 
 
 (Part3)Maze.mod stuff:
-- summon ghosts in a trigger
-- destroy ghost after all doors are opened
+- need to fix double speed on respawn
+- need to re enable portrait changing on respawn
+
 
 Final part stuff:
 - traps in hallways
