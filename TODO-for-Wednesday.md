@@ -3,7 +3,7 @@ Part 1 and 2 done.
 General Stuff: 
 - sound effects
 - appropriate background sound
-- 
+- disable main character attack 
 
 (Part3)Maze.mod stuff:
 - summon ghosts in a trigger
